@@ -175,20 +175,16 @@ flowchart LR
 ## 📊 Stats That Glow
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=borrakrishnaprasanth&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff00e6&icon_color=00f7ff&text_color=c9d1d9&include_all_commits=true&count_private=true&rank_icon=github"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=borrakrishnaprasanth&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff00e6&icon_color=00f7ff&text_color=c9d1d9&rank_icon=github"/>
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=borrakrishnaprasanth&layout=donut-vertical&langs_count=8&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff00e6&text_color=c9d1d9"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=borrakrishnaprasanth&theme=radical&hide_border=true&background=0D1117&ring=FF00E6&fire=00F7FF&currStreakLabel=00F7FF&sideLabels=FF00E6&dates=8B949E" width="70%"/>
+  <img src="https://github-readme-activity-graph-orpin.vercel.app/graph?username=borrakrishnaprasanth&bg_color=0d1117&color=00f7ff&line=ff00e6&point=ffffff&area=true&area_color=ff00e6&hide_border=true&custom_title=Commit%20Heartbeat%20%F0%9F%92%93" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=borrakrishnaprasanth&bg_color=0d1117&color=00f7ff&line=ff00e6&point=ffffff&area=true&area_color=ff00e6&hide_border=true&custom_title=Commit%20Heartbeat%20%F0%9F%92%93" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=borrakrishnaprasanth&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%"/>
+  <img src="https://github-trophies.vercel.app/?username=borrakrishnaprasanth&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%"/>
 </p>
 
 <!-- ═══════════════════════════  SNAKE  ═══════════════════════════ -->
